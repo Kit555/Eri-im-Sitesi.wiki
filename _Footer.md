@@ -1,8 +1,6 @@
 `<!DOCTYPE html>
 <html>
 <head>
-	<title>Erişim Sitesi</title>
-	<link rel="stylesheet" type="text/css" href="style2.css">
 </head>
 <body>
 	<h1><center>Erişim siteme hoşgeldiniz.</center></h1>

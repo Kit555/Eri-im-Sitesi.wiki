@@ -1,4 +1,4 @@
-`<!DOCTYPE html>
+<!DOCTYPE html>
 <html>
 <head>
 </head>
@@ -11,4 +11,4 @@
     <hr size="8" font="comic sans ms" color="black">
     <a href="https://www.eba.gov.tr"><center>Ebaya Dönmek için basabilirsin.</a></center>
 </body>
-</html>`
+</html>
